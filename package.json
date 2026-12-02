@@ -1,0 +1,60 @@
+{
+  "name": "n8n-nodes-buddygeo",
+  "version": "1.0.0",
+  "description": "Official n8n community node for BuddyGeo: OpenStreetMap geocoding, Cascade AI messy-address repair, Natural Language Spatial Q&A, Valhalla routing/isochrones, and workspace credit checks.",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "buddygeo",
+    "geocoding",
+    "reverse-geocoding",
+    "address-cleaning",
+    "openstreetmap",
+    "nominatim",
+    "valhalla",
+    "isochrone",
+    "maps"
+  ],
+  "license": "MIT",
+  "homepage": "https://www.buddygeo.com/docs/n8n-and-automations",
+  "author": {
+    "name": "BuddyGeo",
+    "email": "support@buddygeo.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BuddyGeo/n8n-nodes-buddygeo.git"
+  },
+  "bugs": {
+    "url": "https://github.com/BuddyGeo/n8n-nodes-buddygeo/issues"
+  },
+  "main": "dist/nodes/BuddyGeo/BuddyGeo.node.js",
+  "scripts": {
+    "build": "node ./scripts/build.mjs",
+    "test": "node --test ./test/node.test.mjs",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/BuddyGeoApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/BuddyGeo/BuddyGeo.node.js"
+    ]
+  },
+  "peerDependencies": {
+    "n8n-workflow": ">=1.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
