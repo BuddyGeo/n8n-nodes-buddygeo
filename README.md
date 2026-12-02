@@ -1,4 +1,4 @@
-# `n8n-nodes-buddygeo`
+# `@buddygeo/n8n-nodes-buddygeo`
 
 Official **n8n** community node for **BuddyGeo** — OpenStreetMap geocoding, Cascade AI messy-address repair, Natural Language Spatial Q&A, Valhalla road routing & drive-time isochrones, and workspace credit checks.
 
@@ -7,7 +7,7 @@ Also compatible with **n8n AI Agent** workflows (`usableAsTool: true`).
 ## Installation (in n8n)
 
 1. Open **Settings → Community Nodes → Install**.
-2. Enter `n8n-nodes-buddygeo` and click **Install**.
+2. Enter `@buddygeo/n8n-nodes-buddygeo` and click **Install**.
 3. Create a **BuddyGeo API** credential using a free API key from [www.buddygeo.com/dashboard/keys](https://www.buddygeo.com/dashboard/keys) (2,500 free monthly credits + 250 AI actions, hard cap by default).
 
 ## Supported Operations

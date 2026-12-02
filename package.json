@@ -1,6 +1,9 @@
 {
-  "name": "n8n-nodes-buddygeo",
+  "name": "@buddygeo/n8n-nodes-buddygeo",
   "version": "1.0.0",
+  "publishConfig": {
+    "access": "public"
+  },
   "description": "Official n8n community node for BuddyGeo: OpenStreetMap geocoding, Cascade AI messy-address repair, Natural Language Spatial Q&A, Valhalla routing/isochrones, and workspace credit checks.",
   "keywords": [
     "n8n-community-node-package",
